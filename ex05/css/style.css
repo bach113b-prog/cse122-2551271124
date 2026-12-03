@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #FFFFFF;
+  color: #222222;
+  line-height: 1.7;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 36px 20px;
+}
+
+.company-card {
+  width: 100%;
+  max-width: 720px;
+}
+
+.company-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.company-header h1 {
+  color: #C2185B;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.company-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+.flower-col {
+  flex: 0 0 220px;
+  text-align: center;
+}
+
+.flower-col img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.info-col {
+  flex: 1;
+}
+
+.info-block {
+  margin-bottom: 20px;
+}
+
+.section-badge {
+  display: inline-block;
+  background-color: #FFC0CB;
+  color: #222222;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 2px 10px;
+  margin-bottom: 10px;
+}
+
+.info-block ul {
+  padding-left: 24px;
+  font-size: 16px;
+}
+
+.list-square {
+  list-style-type: square;
+}
+
+.list-circle {
+  list-style-type: circle;
+}
+
+.company-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.company-footer a {
+  color: #0000EE;
+  text-decoration: underline;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .company-header h1 {
+    font-size: 24px;
+  }
+
+  .company-layout {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .flower-col {
+    flex: none;
+    width: 180px;
+  }
+
+  .info-col {
+    width: 100%;
+  }
+}
