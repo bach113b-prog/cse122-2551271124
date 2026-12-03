@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #FFFFFF;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 28px 16px;
+}
+
+.promo-card {
+  width: 100%;
+  max-width: 860px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.main-banner {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 14px 20px;
+}
+
+.main-banner h1 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.sub-banner {
+  background-color: #FBE3E8;
+  color: #C8102E;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.promo-body {
+  padding: 20px 24px 28px;
+}
+
+.promo-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.top-spacer {
+  border-right: 1px solid #E5E5E5;
+}
+
+.top-content {
+  padding-left: 20px;
+}
+
+.top-content::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.promo-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 10px;
+}
+
+.bottom-content {
+  padding-right: 16px;
+}
+
+.product-image {
+  float: right;
+  width: 135px;
+  max-width: 42%;
+  height: auto;
+  margin: 0 0 10px 14px;
+  display: block;
+}
+
+.promo-section {
+  margin-bottom: 16px;
+}
+
+.promo-section:last-child {
+  margin-bottom: 0;
+}
+
+.promo-section h2 {
+  color: #C8102E;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.promo-section ul {
+  padding-left: 18px;
+  font-size: 13.5px;
+  color: #333333;
+}
+
+.promo-section li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 560px) {
+  .promo-body {
+    padding: 18px 16px;
+  }
+
+  .promo-top,
+  .promo-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .top-spacer {
+    display: none;
+  }
+
+  .top-content {
+    padding-left: 0;
+  }
+
+  .promo-bottom {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #E5E5E5;
+  }
+
+  .bottom-content {
+    padding-right: 0;
+  }
+
+  .main-banner h1 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 420px) {
+  .product-image {
+    float: none;
+    margin: 0 auto 14px;
+    max-width: 150px;
+  }
+}
