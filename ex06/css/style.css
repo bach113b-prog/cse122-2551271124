@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #FFFFFF;
+  color: #222222;
+  line-height: 1.6;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+}
+
+.food-card {
+  width: 100%;
+  max-width: 820px;
+  background-color: #F6F0DC;
+  padding: 28px 32px;
+}
+
+.food-header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.food-header h1 {
+  font-family: "Times New Roman", Times, serif;
+  color: #E65100;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.food-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.food-image {
+  flex: 0 0 180px;
+  text-align: center;
+}
+
+.food-image img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.table-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.food-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  border: 1px solid #E0D6C2;
+}
+
+.food-table thead th {
+  background-color: #E65100;
+  color: #FFFFFF;
+  font-weight: bold;
+  text-align: left;
+  padding: 9px 14px;
+  font-size: 14px;
+}
+
+.food-table tbody td {
+  padding: 8px 14px;
+  border-bottom: 1px solid #E0D6C2;
+  font-size: 14.5px;
+}
+
+.food-table tbody tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+.food-table tbody tr:nth-child(even) {
+  background-color: #FDF8EF;
+}
+
+.food-table th.col-stt,
+.food-table td.col-stt {
+  width: 70px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .food-card {
+    padding: 20px 16px;
+  }
+
+  .food-header h1 {
+    font-size: 22px;
+  }
+
+  .food-layout {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .food-image {
+    flex: none;
+    width: 150px;
+  }
+
+  .table-wrap {
+    width: 100%;
+  }
+}
