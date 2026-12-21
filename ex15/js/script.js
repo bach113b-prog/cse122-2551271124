@@ -407,7 +407,7 @@
   KEYS.forEach(({ label, type, wide, aria }) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = label;
+    button.textContent = label === "()" ? "( )" : label;
     button.className = "calc-btn";
 
     if (type === "op") {
