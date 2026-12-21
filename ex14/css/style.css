@@ -117,6 +117,15 @@ body {
   order: 1;
 }
 
+.page-footer {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--card-border);
+  text-align: center;
+  font-size: 13px;
+  color: var(--text);
+}
+
 @media (max-width: 860px) {
   .wonders-grid {
     grid-template-columns: repeat(2, 1fr);
