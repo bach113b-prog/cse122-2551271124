@@ -29,6 +29,20 @@ cse122-2551271124/
 | `ex16` | Bài 16 – Danh sách việc cần làm | Thêm, xoá, đánh dấu hoàn thành (bấm cả nhãn công việc), kiểm tra chuỗi rỗng, cập nhật bộ đếm việc còn lại tức thì |
 | `ex17` | Bài 17 – Kiểm tra biểu mẫu | Form đăng ký dùng `novalidate` + JavaScript validation, regex email chặt chẽ, kiểm tra mật khẩu và xác nhận khớp, hỗ trợ ARIA |
 
+## Ảnh chụp minh họa Chương 2
+
+| Bài 12 – In lịch | Bài 13 – Đồng hồ số |
+| :---: | :---: |
+| ![Bài 12 - In lịch](docs/screenshots/ex12.png) | ![Bài 13 - Đồng hồ số](docs/screenshots/ex13.png) |
+
+| Bài 14 – 6 kỳ quan thiên nhiên Việt Nam | Bài 15 – Máy tính đơn giản |
+| :---: | :---: |
+| ![Bài 14 - 6 kỳ quan thiên nhiên Việt Nam](docs/screenshots/ex14.png) | ![Bài 15 - Máy tính đơn giản](docs/screenshots/ex15.png) |
+
+| Bài 16 – Danh sách việc cần làm | Bài 17 – Kiểm tra biểu mẫu |
+| :---: | :---: |
+| ![Bài 16 - Danh sách việc cần làm](docs/screenshots/ex16.png) | ![Bài 17 - Kiểm tra biểu mẫu](docs/screenshots/ex17.png) |
+
 ## Cách chạy
 
 1. Mở trực tiếp `exXX/index.html` bằng trình duyệt (Chrome, Edge, Firefox).
