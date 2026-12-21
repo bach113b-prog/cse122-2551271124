@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 12 - In lịch</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="calendar-card" aria-label="Ứng dụng in lịch ngày">
+      <div id="calendar-result" class="calendar-box" role="region" aria-live="polite">
+        <p id="cal-year" class="cal-year"></p>
+        <p id="cal-month" class="cal-month"></p>
+        <p id="cal-day" class="cal-day"></p>
+        <p id="cal-weekday" class="cal-weekday"></p>
+        <p id="cal-error" class="cal-error" hidden></p>
+      </div>
+
+      <p id="greeting" class="greeting" aria-live="polite"></p>
+
+      <form id="date-form" class="date-form" novalidate>
+        <div class="field-group">
+          <label for="day">Ngày</label>
+          <input id="day" name="day" type="number" min="1" max="31" step="1" value="24" required>
+        </div>
+
+        <div class="field-group">
+          <label for="month">Tháng</label>
+          <input id="month" name="month" type="number" min="1" max="12" step="1" value="12" required>
+        </div>
+
+        <div class="field-group">
+          <label for="year">Năm</label>
+          <input id="year" name="year" type="number" min="1" max="9999" step="1" value="2026" required>
+        </div>
+
+        <button type="submit" class="btn-print">In lịch</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
