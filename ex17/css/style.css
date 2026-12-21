@@ -40,11 +40,11 @@ body {
   background-color: var(--surface);
   border: 1px solid var(--card-border);
   border-radius: 12px;
-  padding: 32px;
+  padding: 28px 32px;
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 8px;
 }
 
 .form-header h1 {
@@ -80,7 +80,6 @@ body {
   font-size: 16px;
   background-color: var(--surface);
   color: var(--text);
-  transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .field-group input:focus-visible {
@@ -92,9 +91,17 @@ body {
   border-color: var(--valid);
 }
 
+.field-group input.is-valid:focus-visible {
+  outline-color: var(--valid);
+}
+
 .field-group input.is-error {
   border-color: var(--error);
   background-color: var(--error-bg);
+}
+
+.field-group input.is-error:focus-visible {
+  outline-color: var(--error);
 }
 
 .field-feedback {
