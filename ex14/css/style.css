@@ -1,0 +1,150 @@
+:root {
+  --page-bg: #ffffff;
+  --surface: #ffffff;
+  --banner-bg: #2e7d32;
+  --banner-text: #ffeb3b;
+  --heading-green: #1b5e20;
+  --border-green: #2e7d32;
+  --card-border: #e2e8e2;
+  --text: #334155;
+  --shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text);
+  line-height: 1.55;
+  padding: 24px 16px 40px;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.page-header {
+  background-color: var(--banner-bg);
+  color: var(--banner-text);
+  text-align: center;
+  padding: 18px 24px;
+  border-radius: 4px;
+}
+
+.page-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.intro-text {
+  color: var(--heading-green);
+  font-style: italic;
+  font-size: 16px;
+  padding: 18px 8px 22px;
+}
+
+.wonders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.wonder-card {
+  background-color: var(--surface);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wonder-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+}
+
+.wonder-figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  height: 100%;
+}
+
+.wonder-media {
+  order: 1;
+}
+
+.wonder-media img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border: 2px solid var(--border-green);
+  border-radius: 6px;
+}
+
+.wonder-body {
+  order: 2;
+}
+
+.wonder-body h2 {
+  color: var(--heading-green);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.wonder-body p {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.wonder-card:nth-child(even) .wonder-media {
+  order: 2;
+}
+
+.wonder-card:nth-child(even) .wonder-body {
+  order: 1;
+}
+
+@media (max-width: 860px) {
+  .wonders-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .page-header h1 {
+    font-size: 22px;
+  }
+
+  .wonders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wonder-media img {
+    height: 210px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #0f172a;
+    --surface: #1e293b;
+    --heading-green: #86efac;
+    --border-green: #4ade80;
+    --card-border: #334155;
+    --text: #cbd5e1;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  }
+}
