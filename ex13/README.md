@@ -14,3 +14,7 @@
 ## Cách chạy
 
 Mở `index.html` trực tiếp bằng trình duyệt hoặc qua Live Server.
+
+## Mô tả bài tập
+
+Bài tập tạo đồng hồ số theo định dạng giờ, phút, giây. Mỗi chữ số được ghép từ ảnh GIF riêng, đồng hồ cập nhật mỗi giây và lời chào thay đổi theo buổi trong ngày.
