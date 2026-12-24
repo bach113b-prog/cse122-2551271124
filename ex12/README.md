@@ -12,3 +12,7 @@
 ## Cách chạy
 
 Mở `index.html` trực tiếp bằng trình duyệt hoặc qua Live Server.
+
+## Mô tả bài tập
+
+Bài tập xây dựng lịch theo ngày, tháng và năm do người dùng nhập. JavaScript kiểm tra ngày hợp lệ, xử lý năm nhuận, xác định thứ trong tuần và hiển thị lời chào phù hợp với thời gian hiện tại.
