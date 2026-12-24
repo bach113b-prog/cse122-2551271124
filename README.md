@@ -62,3 +62,14 @@ cse122-2551271124/
 - **Họ và tên:** Trần Xuân Bách
 - **MSSV:** 2551271124
 - **GitHub:** https://github.com/bach113b-prog/cse122-2551271124
+## Danh sách bài tập Chương 3
+
+| Thư mục | Tên bài | Nội dung chính |
+| :--- | :--- | :--- |
+| `ex18` | Bài 18 – Trang bài viết kèm danh sách | Drop cap, ảnh nổi và danh sách 2 cột |
+| `ex19` | Bài 19 – Trang giới thiệu địa danh | Ảnh nổi, viền nét đứt và `text-shadow` |
+| `ex20` | Bài 20 – Hiệu ứng ảnh với CSS Filter | 13 hiệu ứng CSS Filter/Transform và JavaScript |
+| `ex21` | Bài 21 – Bố cục trang 4 vùng | CSS Grid, menu, nội dung và quảng cáo responsive |
+| `ex22` | Bài 22 – Chế độ Sáng / Tối | CSS Variables, class `.toi` và JavaScript |
+| `ex23` | Bài 23 – Thư viện ảnh hiệu ứng Hover | CSS Grid, gradient overlay và phóng to ảnh |
+| `ex24` | Bài 24 – Bảng giá 3 gói | Ba thẻ giá và gói Pro nổi bật |
