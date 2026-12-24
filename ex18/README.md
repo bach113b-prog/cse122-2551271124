@@ -8,4 +8,4 @@ Trang bài viết “Bông điên điển – món ngon mùa nước nổi” v�
 - Ảnh `Diendien.jpg` nổi bên phải, có bo góc.
 - Khối danh sách có viền xanh, nền xanh nhạt, tiêu đề in nghiêng màu xanh.
 - 7 món ăn được chia thành 2 cột trên màn hình rộng và 1 cột trên màn hình hẹp.
-- Sử dụng ảnh `icon_list_c.gif` làm ký hiệu danh sách.
+- Danh sách dùng bullet tròn màu đen theo đúng ảnh mẫu PDF.
