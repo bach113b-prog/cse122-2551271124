@@ -24,7 +24,7 @@ cse122-2551271124/
 | :--- | :--- | :--- |
 | `ex12` | Bài 12 – In lịch | Nhập Ngày/Tháng/Năm, đối tượng `Date` (`getDay`, `getMonth`, `getHours`), sự kiện `addEventListener`, hiển thị lịch và lời chào theo buổi |
 | `ex13` | Bài 13 – Đồng hồ số | Đồng hồ `hh:mm:ss` cập nhật mỗi giây bằng `setInterval`, hàm tách số thành 2 ảnh GIF (`00.gif`–`09.gif`), dấu `haicham.gif`, lời chào theo giờ |
-| `ex14` | Bài 14 – 6 kỳ quan thiên nhiên Việt Nam | CSS Grid 3 cột responsive, thẻ `<figure>`/`<figcaption>`, bố cục ảnh chữ so le bằng `:nth-child(even)`, ảnh viền `#2E7D32` bo góc `6px` |
+| `ex14` | Bài 14 – 6 kỳ quan thiên nhiên Việt Nam | CSS Grid 3 cột responsive, thẻ `<figure>`/`<figcaption>`, ảnh viền `#2E7D32` bo góc `6px` |
 | `ex15` | Bài 15 – Máy tính đơn giản | Bàn phím lưới 4×5, parser biểu thức an toàn (không dùng `eval`/`Function`), hỗ trợ `%`, ngoặc lồng `()`, bàn phím vật lý, hiển thị đồng thời phép tính và kết quả |
 | `ex16` | Bài 16 – Danh sách việc cần làm | Thêm, xoá, đánh dấu hoàn thành (bấm cả nhãn công việc), kiểm tra chuỗi rỗng, cập nhật bộ đếm việc còn lại tức thì |
 | `ex17` | Bài 17 – Kiểm tra biểu mẫu | Form đăng ký dùng `novalidate` + JavaScript validation, regex email chặt chẽ, kiểm tra mật khẩu và xác nhận khớp, hỗ trợ ARIA |

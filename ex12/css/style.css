@@ -200,22 +200,3 @@ body {
     margin: 22px 0;
   }
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page-bg: #0f172a;
-    --surface: #1e293b;
-    --text: #f1f5f9;
-    --primary: #60a5fa;
-    --accent: #f87171;
-    --border-light: #475569;
-    --input-border: #64748b;
-    --btn-bg: #475569;
-    --btn-hover: #334155;
-    --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-  }
-
-  body {
-    background-image: none;
-  }
-}

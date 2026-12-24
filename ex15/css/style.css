@@ -171,10 +171,3 @@ body {
     font-size: 20px;
   }
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page-bg: #030712;
-    --shadow: 0 18px 42px rgba(0, 0, 0, 0.65);
-  }
-}

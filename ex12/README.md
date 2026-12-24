@@ -5,7 +5,7 @@
 ## Cấu trúc & kỹ thuật
 
 - `index.html`: Form nhập liệu semantic và vùng hiển thị lịch (`aria-live="polite"`).
-- `css/style.css`: Nền `images/Nen.gif` lặp, biến CSS `:root`, responsive và dark mode.
+- `css/style.css`: Nền `images/Nen.gif` lặp, biến CSS `:root`, responsive.
 - `js/script.js`: Xử lý sự kiện `submit` bằng `addEventListener`, dùng `Date` (`getDay()`, `getMonth()`, `getHours()`), hỗ trợ chính xác cả năm `1`–`99` bằng `setFullYear()`, kiểm tra ngày hợp lệ (kể cả năm nhuận).
 - `images/Nen.gif`: Ảnh nền trang.
 

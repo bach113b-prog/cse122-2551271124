@@ -109,22 +109,7 @@ body {
   color: var(--text);
 }
 
-.wonder-card:nth-child(even) .wonder-media {
-  order: 2;
-}
 
-.wonder-card:nth-child(even) .wonder-body {
-  order: 1;
-}
-
-.page-footer {
-  margin-top: 28px;
-  padding-top: 14px;
-  border-top: 1px solid var(--card-border);
-  text-align: center;
-  font-size: 13px;
-  color: var(--text);
-}
 
 @media (max-width: 860px) {
   .wonders-grid {
@@ -143,17 +128,5 @@ body {
 
   .wonder-media img {
     height: 210px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page-bg: #0f172a;
-    --surface: #1e293b;
-    --heading-green: #86efac;
-    --border-green: #4ade80;
-    --card-border: #334155;
-    --text: #cbd5e1;
-    --shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
   }
 }

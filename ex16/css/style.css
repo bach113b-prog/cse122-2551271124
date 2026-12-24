@@ -245,19 +245,3 @@ body {
     padding: 12px 16px;
   }
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page-bg: #0f172a;
-    --surface: #1e293b;
-    --input-border: #475569;
-    --divider: #334155;
-    --text: #f1f5f9;
-    --muted: #94a3b8;
-    --done-text: #64748b;
-    --delete-bg: #7f1d1d;
-    --delete-hover: #991b1b;
-    --delete-text: #fecaca;
-    --shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
-  }
-}

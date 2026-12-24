@@ -5,7 +5,7 @@
 ## Cấu trúc & kỹ thuật
 
 - `index.html`: Vùng đồng hồ `role="timer"` và lời chào.
-- `css/style.css`: Nền đồng hồ `#000000`, ảnh cao `52px`, biến CSS `:root`, responsive và dark mode.
+- `css/style.css`: Nền đồng hồ `#000000`, ảnh cao `52px`, biến CSS `:root`, responsive.
 - `js/script.js`: Dùng `Date` và `setInterval`, tách hàm đổi mỗi số thành cặp 2 ảnh (hàng chục + hàng đơn vị), tái sử dụng node `<img>` và gán `width`/`height` theo đúng tỷ lệ gốc (`16×21` → `40×52`).
 - `images/`: Bộ ảnh `00.gif` → `09.gif` và `haicham.gif`.
 

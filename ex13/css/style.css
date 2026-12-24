@@ -96,12 +96,3 @@ body {
     font-size: 26px;
   }
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page-bg: #0f172a;
-    --greeting-bg: #1e293b;
-    --greeting-color: #f87171;
-    --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-  }
-}
