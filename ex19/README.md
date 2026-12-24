@@ -9,3 +9,7 @@ Trang giới thiệu “Mũi Né – Huyền bí và quyến rũ”.
 - Nội dung có viền nét đứt màu cam và bo góc.
 - Hai từ “Phan Thiết” và “Hòn Rơm” được tô đỏ và in đậm.
 - Bố cục chuyển sang một cột khi màn hình hẹp.
+
+## Mô tả bài tập
+
+Bài tập giới thiệu Mũi Né bằng ảnh đồi cát ở cột trái, tiêu đề vàng có bóng chữ, nội dung viền nét đứt màu cam và các từ “Phan Thiết”, “Hòn Rơm” được nhấn mạnh màu đỏ.
