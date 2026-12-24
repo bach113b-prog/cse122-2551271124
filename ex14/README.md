@@ -15,3 +15,7 @@ Trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam theo bố cục lướ
 Mở `index.html` trực tiếp bằng trình duyệt hoặc qua Live Server.
 
 - js/script.js: Tệp JavaScript tối thiểu theo cấu trúc repo, vì Bài 14 không yêu cầu xử lý tương tác bằng JavaScript.
+
+## Mô tả bài tập
+
+Bài tập giới thiệu sáu kỳ quan thiên nhiên Việt Nam bằng CSS Grid. Mỗi thẻ gồm ảnh, số thứ tự, tiêu đề và mô tả, có bố cục responsive. File `js/script.js` được bổ sung để đáp ứng cấu trúc bắt buộc của hệ thống nộp bài, dù bài không yêu cầu xử lý tương tác.
