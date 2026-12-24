@@ -11,3 +11,7 @@
 ## Cách chạy
 
 Mở `index.html` trực tiếp bằng trình duyệt hoặc qua Live Server.
+
+## Mô tả bài tập
+
+Bài tập tạo danh sách việc cần làm. Người dùng có thể thêm việc, đánh dấu hoàn thành bằng ô chọn hoặc nhãn, xóa việc và theo dõi số việc chưa hoàn thành, đồng thời không được nhập nội dung chỉ gồm khoảng trắng.
