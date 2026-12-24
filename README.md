@@ -73,3 +73,7 @@ cse122-2551271124/
 | `ex22` | Bài 22 – Chế độ Sáng / Tối | CSS Variables, class `.toi` và JavaScript |
 | `ex23` | Bài 23 – Thư viện ảnh hiệu ứng Hover | CSS Grid, gradient overlay và phóng to ảnh |
 | `ex24` | Bài 24 – Bảng giá 3 gói | Ba thẻ giá và gói Pro nổi bật |
+
+## Mô tả phạm vi bài tập
+
+Chương 2 tập trung vào thao tác DOM, sự kiện, đối tượng `Date`, đồng hồ GIF, máy tính, danh sách việc và kiểm tra biểu mẫu. Chương 3 mở rộng sang CSS Grid, Flexbox, CSS Filter, SVG filter, CSS Variables, hiệu ứng Hover và bố cục bảng giá responsive.
