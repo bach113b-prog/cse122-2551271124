@@ -13,3 +13,5 @@ Trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam theo bố cục lướ
 ## Cách chạy
 
 Mở `index.html` trực tiếp bằng trình duyệt hoặc qua Live Server.
+
+- js/script.js: Tệp JavaScript tối thiểu theo cấu trúc repo, vì Bài 14 không yêu cầu xử lý tương tác bằng JavaScript.
