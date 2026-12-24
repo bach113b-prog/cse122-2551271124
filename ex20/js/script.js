@@ -1,0 +1,4 @@
+const effects=[['Gray','effect-gray'],['Xray','effect-xray'],['Invert','effect-invert'],['FlipH','effect-flip-h'],['FlipV','effect-flip-v'],['Glow','effect-glow'],['Shadow','effect-shadow'],['Bold Shadow','effect-bold-shadow'],['DropShadow','effect-drop-shadow'],['Blur','effect-blur'],['Wave','effect-wave'],['Mask','effect-mask'],['Alpha','effect-alpha']];
+const rose=document.querySelector('#rose');const filterButtons=document.querySelector('#filters');
+function applyEffect(button,className){rose.className=className;filterButtons.querySelectorAll('button').forEach(item=>item.classList.toggle('active',item===button));}
+effects.forEach(([label,className],index)=>{const button=document.createElement('button');button.type='button';button.textContent=label;button.addEventListener('click',()=>applyEffect(button,className));filterButtons.append(button);if(index===0)button.classList.add('active');});

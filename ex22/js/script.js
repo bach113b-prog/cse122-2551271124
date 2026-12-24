@@ -1,0 +1,2 @@
+const themePage=document.querySelector('.theme-page');const themeToggle=document.querySelector('#theme-toggle');const status=document.querySelector('#theme-status');
+themeToggle.addEventListener('click',()=>{const isDark=themePage.classList.toggle('toi');themeToggle.setAttribute('aria-pressed',String(isDark));status.textContent=isDark?'Đây là giao diện ở chế độ TỐI (đang bật).':'Đây là giao diện ở chế độ SÁNG (đang bật).';});
