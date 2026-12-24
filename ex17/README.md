@@ -11,3 +11,7 @@ Form đăng ký tài khoản kiểm tra dữ liệu hoàn toàn bằng JavaScrip
 ## Cách chạy
 
 Mở `index.html` trực tiếp bằng trình duyệt hoặc qua Live Server.
+
+## Mô tả bài tập
+
+Bài tập kiểm tra form đăng ký tài khoản bằng JavaScript. Form kiểm tra họ tên, email, mật khẩu và xác nhận mật khẩu, hiển thị lỗi dưới từng trường và kiểm tra lại khi người dùng sửa dữ liệu.
